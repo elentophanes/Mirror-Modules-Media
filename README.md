@@ -1,10 +1,14 @@
-# MMM-SeasonalBorders-media
+# Mirror-Modules-Media
 
-The pictures for the README of [MMM-SeasonalBorders](https://github.com/elentophanes/MMM-SeasonalBorders), a module
-that draws seasonal borders around a [MagicMirror²](https://magicmirror.builders/).
+The pictures for the READMEs of my modules for [MagicMirror²](https://magicmirror.builders/). This is not an official
+MagicMirror² repository.
 
-They are kept here so that a mirror doesn't download them with the module. **You don't need this repository to use the
-module.**
+They are kept here so that a mirror doesn't download them with a module. **You don't need this repository to use the
+modules.**
+
+## MMM-SeasonalBorders
+
+[MMM-SeasonalBorders](https://github.com/elentophanes/MMM-SeasonalBorders) draws seasonal borders around the mirror.
 
 | Group | In motion | Side by side |
 |---|---|---|
@@ -14,7 +18,7 @@ module.**
 | Flags | [flags.gif](flags.gif) | [flags.png](flags.png) |
 | Fireworks | [fireworks.gif](fireworks.gif) | [fireworks.png](fireworks.png) |
 
-The README of the module and other pages link to these files by name, so keep the names when a picture is replaced.
+The READMEs of the modules and other pages link to these files by name, so keep the names when a picture is replaced.
 
 ## Licence
 
