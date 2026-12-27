@@ -18,6 +18,15 @@ modules.**
 | Flags | [flags.gif](flags.gif) | [flags.png](flags.png) |
 | Fireworks | [fireworks.gif](fireworks.gif) | [fireworks.png](fireworks.png) |
 
+## MMM-Ambience
+
+[MMM-Ambience](https://github.com/elentophanes/MMM-Ambience) draws a background, an overlay and a border around the mirror.
+
+| Group | Side by side |
+|---|---|
+| The five scenes | [screenshot.png](https://github.com/elentophanes/MMM-Ambience/blob/main/screenshot.png), in the module |
+| Overlays | [overlays.png](ambience/overlays.png) |
+
 The READMEs of the modules and other pages link to these files by name, so keep the names when a picture is replaced.
 
 ## Licence
