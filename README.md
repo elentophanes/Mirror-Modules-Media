@@ -14,6 +14,7 @@ modules.**
 |---|---|---|
 | Through the year | [demo.gif](demo.gif) | [screenshot.png](https://github.com/elentophanes/MMM-SeasonalBorders/blob/main/screenshot.png), in the module |
 | Four seasons | | [four-seasons.png](four-seasons.png) |
+| Lunar New Year, Holi, Diwali and Advent | | [new-borders.png](new-borders.png) |
 | Through the day | [daily.gif](daily.gif) | [daily.png](daily.png) |
 | Flags | [flags.gif](flags.gif) | [flags.png](flags.png) |
 | Fireworks | [fireworks.gif](fireworks.gif) | [fireworks.png](fireworks.png) |
