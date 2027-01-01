@@ -27,6 +27,7 @@ modules.**
 |---|---|
 | The five scenes | [screenshot.png](https://github.com/elentophanes/MMM-Ambience/blob/main/screenshot.png), in the module |
 | Overlays | [overlays.png](ambience/overlays.png) |
+| Your own photos and pictures | [own-photos.jpg](ambience/own-photos.jpg) |
 | The live preview, at New Year | [new-year-preview.png](ambience/new-year-preview.png) |
 
 The READMEs of the modules and other pages link to these files by name, so keep the names when a picture is replaced.
